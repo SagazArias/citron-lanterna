@@ -6,7 +6,7 @@ Ultimate y Mario Kart 8 Deluxe, también contra consolas Switch reales.
 
 - **Cómo jugar**: [LANTERNA.md](LANTERNA.md).
 - **Descarga**: [Releases → nightly-windows](../../releases/tag/nightly-windows).
-- **En una Switch**: el homebrew [Preterna](https://github.com/SagazArias/preterna).
+- **En una Switch**: el homebrew [Preterna](https://github.com/lanterna-net/preterna).
 
 ## Legal
 
